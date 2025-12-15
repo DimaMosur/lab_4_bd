@@ -1,0 +1,10 @@
+database:
+  host: 'localhost'
+  user: 'root'
+  password: ''
+  database: 'airbnb2'
+  port: 3306
+
+flask:
+  secret_key: 'your-secret-key-here'
+  debug: True
